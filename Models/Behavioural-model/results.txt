@@ -1,0 +1,13 @@
+==================================================
+Model          : LSTM
+Checkpoint     : violence_lstm.pt
+Test Accuracy  : 0.8300
+Precision      : 0.8235
+Recall         : 0.8400
+F1 Score       : 0.8317
+
+Confusion Matrix (rows=Actual, cols=Predicted):
+            NonViolence  Violence
+NonViolence           82        18
+Violence              16        84
+==================================================

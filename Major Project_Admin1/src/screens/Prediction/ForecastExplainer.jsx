@@ -1,0 +1,4 @@
+import Panel from '@/components/ui/Panel'
+export default function ForecastExplainer({ contributions, countedAlerts = [] }) {
+  return <Panel title="Why this prediction?" right={<span className="font-mono text-micro tracking-wide font-medium text-muted">STAGE-2 EXPLANATION</span>}><div className="space-y-3 p-4">{contributions.map((item) => <div key={item.feature}><p className="font-mono text-caption font-medium text-[#d8e0e8]">{item.feature}</p><p className="mt-1 text-caption text-muted">{item.text}</p></div>)}{countedAlerts.length > 0 && <div><p className="font-mono text-caption font-medium text-[#d8e0e8]">Nowcast alerts counted</p>{countedAlerts.map((alert) => <p key={alert.id} className="mt-1 text-caption text-muted">{alert.type} · {alert.age_minutes}m ago</p>)}</div>}</div></Panel>
+}

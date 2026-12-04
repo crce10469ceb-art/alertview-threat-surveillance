@@ -1,0 +1,16 @@
+{
+  "incident_type": "violence",
+  "version": "v1.0-violence-fallback",
+  "data_basis": "chicago_temporal_non_geographic",
+  "idx95": 2.0,
+  "med_threshold": 1.15,
+  "high_threshold": 1.5,
+  "metrics": {
+    "rmse": 3.0303,
+    "spearman": 0.1492,
+    "top_decile_capture": 0.1592,
+    "lift_over_baseline": -0.0074
+  },
+  "feature_importances": {},
+  "model_type": "FlatPriorModel"
+}

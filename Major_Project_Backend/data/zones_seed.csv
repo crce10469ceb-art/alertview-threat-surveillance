@@ -1,0 +1,12 @@
+zone_code,state_code,city,police_zone,division,police_station,locality,landmark,zone_type,display_name,lat,lon,active
+MH-MUM-Z01-CSMT-001,MH,Mumbai,TO_VERIFY,TO_VERIFY,TO_VERIFY,Fort,CSMT Central Terminal Main Concourse,railway_station,CSMT Central Station — TO_VERIFY PS (Zone TO_VERIFY),18.9400,72.8353,True
+MH-MUM-Z01-CHURC-002,MH,Mumbai,TO_VERIFY,TO_VERIFY,TO_VERIFY,Churchgate,Churchgate Railway Station West,railway_station,Churchgate Station — TO_VERIFY PS (Zone TO_VERIFY),18.9322,72.8264,True
+MH-MUM-Z01-CRAWF-003,MH,Mumbai,TO_VERIFY,TO_VERIFY,TO_VERIFY,Dhobi Talao,Crawford Market Fresh Produce Wing,market,Crawford Market — TO_VERIFY PS (Zone TO_VERIFY),18.9472,72.8347,True
+MH-MUM-Z01-MARIN-004,MH,Mumbai,TO_VERIFY,TO_VERIFY,TO_VERIFY,Marine Lines,Marine Drive Promenade North,promenade_beach,Marine Drive Promenade — TO_VERIFY PS (Zone TO_VERIFY),18.9432,72.8231,True
+MH-MUM-Z04-DADAR-001,MH,Mumbai,TO_VERIFY,TO_VERIFY,TO_VERIFY,Dadar,Dadar Railway Station East Exit,railway_station,Dadar Railway Station East Exit — TO_VERIFY PS (Zone TO_VERIFY),19.0178,72.8478,True
+MH-MUM-Z05-KURLA-001,MH,Mumbai,TO_VERIFY,TO_VERIFY,TO_VERIFY,Kurla West,Kurla West Bus Depot Bay 3,bus_terminal,Kurla West Bus Depot — TO_VERIFY PS (Zone TO_VERIFY),19.0657,72.8794,True
+MH-MUM-Z09-BANDR-001,MH,Mumbai,TO_VERIFY,TO_VERIFY,TO_VERIFY,Bandra East,Bandra Terminus Concourse,railway_station,Bandra Terminus Concourse — TO_VERIFY PS (Zone TO_VERIFY),19.0628,72.8415,True
+MH-MUM-Z09-LINKR-002,MH,Mumbai,TO_VERIFY,TO_VERIFY,TO_VERIFY,Bandra West,Linking Road Shopping Corridor,market,Linking Road Retail Promenade — TO_VERIFY PS (Zone TO_VERIFY),19.0596,72.8335,True
+MH-MUM-Z09-JUHUB-003,MH,Mumbai,TO_VERIFY,TO_VERIFY,TO_VERIFY,Juhu,Juhu Beach Public Promenade,promenade_beach,Juhu Beach Promenade — TO_VERIFY PS (Zone TO_VERIFY),19.0988,72.8264,True
+MH-MUM-Z10-ANDHE-001,MH,Mumbai,TO_VERIFY,TO_VERIFY,TO_VERIFY,Andheri East,Andheri Metro Interchange Gate 2,metro_station,Andheri Metro Interchange — TO_VERIFY PS (Zone TO_VERIFY),19.1197,72.8468,True
+MH-MUM-Z11-BORIV-001,MH,Mumbai,TO_VERIFY,TO_VERIFY,TO_VERIFY,Borivali West,Borivali Station West Concourse,railway_station,Borivali Station West Concourse — TO_VERIFY PS (Zone TO_VERIFY),19.2294,72.8576,True

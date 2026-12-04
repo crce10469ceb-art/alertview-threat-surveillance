@@ -1,0 +1,20 @@
+{
+  "incident_type": "weapon",
+  "version": "v1.0-weapon-xgb",
+  "data_basis": "chicago_temporal_non_geographic",
+  "idx95": 2.4717869758605957,
+  "med_threshold": 1.349949836730957,
+  "high_threshold": 2.1446187496185303,
+  "metrics": {
+    "rmse": 3.984,
+    "spearman": 0.1081,
+    "top_decile_capture": 0.0945,
+    "lift_over_baseline": 0.0305
+  },
+  "feature_importances": {
+    "hour": 0.5904070734977722,
+    "day_of_week": 0.2167346030473709,
+    "month": 0.19285830855369568
+  },
+  "model_type": "XGBoostThreatModel"
+}

@@ -1,0 +1,6 @@
+ultralytics==8.3.0          # YOLOv8 - face detection
+insightface==0.7.3          # ArcFace - face recognition/embeddings
+onnxruntime==1.18.0         # Required backend for insightface models
+opencv-python==4.10.0.84    # Webcam capture, drawing boxes/labels
+numpy==1.26.4
+pandas==2.2.2                # Reading/writing identities.csv, logs

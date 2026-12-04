@@ -1,0 +1,15 @@
+export function getPageTitle(pathname) {
+  if (pathname === '/') return 'OVERVIEW'
+  if (pathname.startsWith('/zones')) return 'ZONE DETAIL'
+  if (pathname === '/alerts') return 'LIVE ALERTS'
+  if (pathname.startsWith('/review')) return 'REVIEW'
+  if (pathname === '/prediction') return 'PREDICTION'
+  if (pathname === '/feedback') return 'FEEDBACK'
+  if (pathname === '/tracking') return 'TRACKING'
+  if (pathname === '/activity') return 'ACTIVITY'
+  if (pathname === '/verification') return 'VERIFICATION'
+  if (pathname === '/people') return 'PEOPLE'
+  if (pathname === '/analytics') return 'ANALYTICS'
+  if (pathname === '/reports') return 'REPORTS'
+  return 'OVERVIEW'
+}

@@ -1,0 +1,42 @@
+# Python environments
+.venv/
+.venv-1/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Secrets (never commit)
+.env
+*.env.local
+
+# Databases and runtime backups
+*.db
+*.db-shm
+*.db-wal
+*.db.bak*
+Major_Project_Backend/data/snapshots/
+Major_Project_Backend/data/temp_uploads/
+
+# Large datasets / archives
+Models/Behavioural-model/Real Life Violence Dataset/
+Models/Behavioural-model/cache/
+Models/weapon_detector_v3/data/
+Models/weapon_detector_v3/raw_sources/
+Models/weapon_detector_v3/label_audit/
+Models/weapon_detector_v3/background_negatives/
+Models/weapon_detector_v3/*.zip
+Major_Project_Backend/data/raw/
+
+# Logs
+*.log
+
+# Personal / biometric data (kept locally, never published)
+Models/face_recognition_system/data/enrolled_faces/
+Models/face_recognition_system/data/logs/
+Models/face_recognition_system/database/identities.csv
+Models/face_recognition_system/database/gallery_embeddings.pkl
